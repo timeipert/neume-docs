@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * Reads transcription data in the formats the Corpus Monodicum tools produce and
  * turns it into one result per source.

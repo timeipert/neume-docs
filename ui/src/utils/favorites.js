@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * Favourite snippets. A cell can hold many snippets of one code; the person picks the ones that stand for it
  * and the table always shows those, one under the other. A cell without a favourite shows its first snippet, as it did,

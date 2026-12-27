@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 import { defineStore } from 'pinia'
 import { ref, watch } from 'vue'
 import { defaultSnippetAttributes, cleanSnippetAttributes } from '../utils/snippetAttributes'

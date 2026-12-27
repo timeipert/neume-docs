@@ -1,0 +1,261 @@
+{
+  "scripts/e2e-smoke.mjs": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "scripts/make-demo-docs.mjs": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/App.vue": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/components/SmartImage.vue": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/components/StateWrapper.vue": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/components/docs/DocLineGallery.vue": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/components/gallery/GalleryModal.vue": {
+    "no-unused-vars": {
+      "count": 5
+    }
+  },
+  "src/components/metadata/ColumnCheckEditor.vue": {
+    "vue/no-mutating-props": {
+      "count": 6
+    }
+  },
+  "src/components/metadata/ColumnSettingsDialog.vue": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/components/patterns/PatternMeiEditor.vue": {
+    "no-unused-vars": {
+      "count": 2
+    }
+  },
+  "src/components/projects/CellDrawer.vue": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/components/projects/ScreenshotsPanel.vue": {
+    "no-unused-vars": {
+      "count": 2
+    }
+  },
+  "src/components/settings/MetadataSchema.vue": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/composables/useDataManagement.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/composables/useDocumentations.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/composables/useImageManifest.js": {
+    "no-useless-assignment": {
+      "count": 1
+    }
+  },
+  "src/composables/useManagerWorkspace.js": {
+    "no-useless-assignment": {
+      "count": 1
+    }
+  },
+  "src/composables/usePdfExport.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/composables/useStaticExport.js": {
+    "no-unused-vars": {
+      "count": 2
+    }
+  },
+  "src/composables/useWorkspaceStorage.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/router/index.js": {
+    "no-unused-vars": {
+      "count": 2
+    }
+  },
+  "src/services/corpus/corpusReader.js": {
+    "preserve-caught-error": {
+      "count": 1
+    }
+  },
+  "src/services/mmmo/matching.js": {
+    "no-useless-assignment": {
+      "count": 1
+    }
+  },
+  "src/stores/annotations.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/stores/githubSession.js": {
+    "preserve-caught-error": {
+      "count": 1
+    }
+  },
+  "src/stores/iiif.js": {
+    "no-unused-vars": {
+      "count": 1
+    },
+    "preserve-caught-error": {
+      "count": 1
+    }
+  },
+  "src/stores/manuscriptMeta.js": {
+    "no-unused-vars": {
+      "count": 2
+    }
+  },
+  "src/stores/ommr.js": {
+    "no-unused-vars": {
+      "count": 2
+    }
+  },
+  "src/stores/saveReminder.test.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/stores/settings.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/utils/documentation.js": {
+    "no-control-regex": {
+      "count": 2
+    },
+    "no-useless-assignment": {
+      "count": 1
+    }
+  },
+  "src/utils/githubAuth.test.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/utils/gridOps.js": {
+    "no-irregular-whitespace": {
+      "count": 1
+    }
+  },
+  "src/utils/idb.js": {
+    "no-unused-vars": {
+      "count": 2
+    }
+  },
+  "src/utils/iiifUrls.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/utils/manuscriptFilter.js": {
+    "no-useless-assignment": {
+      "count": 2
+    }
+  },
+  "src/utils/manuscriptFilter.test.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/utils/neumeTreePdf.js": {
+    "no-useless-assignment": {
+      "count": 1
+    }
+  },
+  "src/utils/ommrParser.js": {
+    "no-unused-vars": {
+      "count": 3
+    }
+  },
+  "src/utils/pictureCache.js": {
+    "no-useless-assignment": {
+      "count": 1
+    }
+  },
+  "src/utils/projectTable.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/utils/snippetAttributes.js": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/utils/sorting.js": {
+    "no-useless-escape": {
+      "count": 6
+    }
+  },
+  "src/views/GlobalAnalysisView.vue": {
+    "no-unused-vars": {
+      "count": 2
+    },
+    "no-useless-escape": {
+      "count": 2
+    }
+  },
+  "src/views/ManuscriptAnnotationsView.vue": {
+    "no-unused-vars": {
+      "count": 3
+    }
+  },
+  "src/views/ManuscriptMetadataView.vue": {
+    "no-irregular-whitespace": {
+      "count": 1
+    }
+  },
+  "src/views/PatternLibraryView.vue": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/views/ProjectPageView.vue": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/views/PublicManuscriptsView.vue": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  },
+  "src/views/PublicNeumeTableView.vue": {
+    "no-unused-vars": {
+      "count": 5
+    }
+  }
+}

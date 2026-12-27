@@ -42,6 +42,14 @@ jobs:
         working-directory: ./ui
         run: npm ci
 
+      - name: Lint
+        working-directory: ./ui
+        run: npm run lint
+
+      - name: Type-check
+        working-directory: ./ui
+        run: npm run typecheck
+
       - name: Run tests
         working-directory: ./ui
         run: npm test
@@ -72,6 +80,10 @@ jobs:
           VITE_AUTH_PROXY_URL: ${{ vars.VITE_AUTH_PROXY_URL }}
           VITE_GITHUB_APP_URL: ${{ vars.VITE_GITHUB_APP_URL }}
         run: npm run build
+
+      - name: Browser smoke test
+        working-directory: ./ui
+        run: npm run e2e:pages
 
       # Pages deployed by a workflow takes the address from its settings; the file keeps the
       # site's address with the site, wherever it is copied to.

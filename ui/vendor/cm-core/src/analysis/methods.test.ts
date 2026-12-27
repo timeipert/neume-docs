@@ -102,7 +102,8 @@ describe('overview', () => {
 
   it('draws the whole corpus as one series when there are no groups or one group is asked for', () => {
     const c = corpusOf([plain([30, 32]), plain([30])], (i) => ({ 'src:quellensigle': i === 0 ? 'A' : 'B' }));
-    for (const params of [{ groupBy: '' }, { groupBy: 'src:quellensigle', groupsShown: 1 }]) {
+    const oneSeriesCases: Record<string, string | number>[] = [{ groupBy: '' }, { groupBy: 'src:quellensigle', groupsShown: 1 }];
+    for (const params of oneSeriesCases) {
       const fig = run('overview', c, params).views.find((v) => v.kind === 'figure');
       assert.ok(fig && fig.kind === 'figure');
       assert.ok(fig.panels.every((p) => p.series === undefined));

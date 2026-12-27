@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * Which version of a documentation is being looked at. A documentation on GitHub changes whenever
  * its authors push; a citation should name the version it was made from, and a link in it should

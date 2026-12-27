@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * The key a source's manifest is kept under. A source is named by its manifest ('Kön D'), or
  * more closely — 'Kön D-219v-a-19' belongs to the manifest 'Kön D' (the longest key it starts with,

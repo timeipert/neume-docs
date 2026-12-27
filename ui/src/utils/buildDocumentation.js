@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * Makes a documentation (see utils/documentation) out of what the editor holds: the published
  * manuscripts with their pattern tables and snippets, the published collections of screenshots,

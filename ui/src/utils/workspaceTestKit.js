@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * Test helpers: the real stores on a throwaway localStorage, with a stand-in for
  * the custom-manuscript store (which lives in IndexedDB, absent from node).

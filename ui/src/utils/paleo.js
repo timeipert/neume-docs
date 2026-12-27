@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * Paleographic attributes: what a snippet says about the way a sign is written, set when
  * the snippet is made — `r`, `l`, a longer key like `rl`. They are defined beforehand, in the

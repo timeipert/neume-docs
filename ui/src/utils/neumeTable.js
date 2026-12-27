@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * The neume table: how patterns are ordered, which of them make up the
  * standard table, and how special signs are assigned to their columns.

@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * Helpers for "direct snippets" — images pasted, dropped or uploaded straight
  * into the app (e.g. a screenshot cropped out of a manuscript facsimile),

@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * Where a documentation is read from: a web address (a repository on GitHub, or any server), or
  * memory (what the editor has just built, for a preview). Both answer the same three questions:

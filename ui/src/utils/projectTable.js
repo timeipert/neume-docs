@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * The table of a project: two levels of columns, and how a project's selection
  * of them is kept.

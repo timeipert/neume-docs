@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * Structural analysis of a transcription code, for grouping patterns and for
  * deriving MEI neume components.

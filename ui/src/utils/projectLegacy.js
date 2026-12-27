@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * Work made before projects existed — a neume table per manuscript, a custom
  * collection of screenshots — as projects.

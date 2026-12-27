@@ -1,3 +1,4 @@
+// @ts-nocheck: had type errors when the type check was added (2026-12-25). Fix them and remove this line.
 /**
  * What the app asks of GitHub once a person is signed in: who they are, which repositories the app
  * may write to, and putting a set of files into one. The token and the network are handed in.
